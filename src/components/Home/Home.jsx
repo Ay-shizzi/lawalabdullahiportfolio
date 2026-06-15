@@ -2,7 +2,6 @@ import React from "react";
 import { FiGithub } from "react-icons/fi";
 import { FiTwitter } from "react-icons/fi";
 import { FiLinkedin } from "react-icons/fi";
-// import { Link } from "react-router-dom";
 import heroImg from "../../assets/heroimg.png";
 
 const Home = (props) => {
