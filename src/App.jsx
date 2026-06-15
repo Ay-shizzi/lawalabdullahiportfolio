@@ -39,32 +39,32 @@ const febox3Description =
   "I help bring ideas to life through intuitive mobile applications for Android and iOS. Working with a skilled team, we design and develop mobile solutions that provide smooth user experiences and reliable performance.";
 
 /////////////////////////////////////////////////////////   PORTFOLIO   //////////////////////////////////////////////////////////
-const pobox1Img = "../../public/WOD.png";
+const pobox1Img = "/WOD.png";
 const pobox1Title = "Walks Of Dubai";
 const pobox1NumOfLikes = "209";
 const pobox1Link = "https://walksofdubai.com/";
 
-const pobox2Img = "../../public/Better Than Points.png";
+const pobox2Img = "/Better Than Points.png";
 const pobox2Title = "Better Than Points";
 const pobox2NumOfLikes = "86";
 const pobox2Link = "https://betterthanpoints.com/";
 
-const pobox3Img = "../../public/AXS.png";
+const pobox3Img = "/AXS.png";
 const pobox3Title = "AXS Agency";
 const pobox3NumOfLikes = "120";
 const pobox3Link = "https://axs-agency.webflow.io/";
 
-const pobox4Img = "../../public/Ben Maria.png";
+const pobox4Img = "/Ben Maria.png";
 const pobox4Title = "Ben Marias: Director of Photography";
 const pobox4NumOfLikes = "110";
 const pobox4Link = "https://www.benmarias.com/";
 
-const pobox5Img = "../../public/FHANDP.png";
+const pobox5Img = "/FHANDP.png";
 const pobox5Title = "FHANDP";
 const pobox5NumOfLikes = "36";
 const pobox5Link = "https://www.fhandp.com/";
 
-const pobox6Img = "../../public/L&F Real Estate.png";
+const pobox6Img = "/L&F Real Estate.png";
 const pobox6Title = "L&F Real Estate";
 const pobox6NumOfLikes = "18";
 const pobox6Link = "https://landfrealestate.com/";
