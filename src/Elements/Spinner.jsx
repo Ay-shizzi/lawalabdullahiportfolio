@@ -1,6 +1,6 @@
 // Spinner.js
 import React from "react";
-import ClipLoader from "react-spinners/ClipLoader";
+import { ClipLoader } from "react-spinners";
 
 const Spinner = () => {
   return (

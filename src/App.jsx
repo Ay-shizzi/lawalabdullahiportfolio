@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 
 //LAYOUTS
 import Nav, { navbarInstance } from "./Layouts/Nav";
@@ -17,6 +17,7 @@ import Pricing from "./components/Pricing/Pricing";
 import Seperator from "./Elements/Seperator";
 import BackToTop from "./Elements/BackToTop";
 import WhatsAppButton from "./Elements/Whatsapp";
+import Spinner from "./Elements/Spinner";
 
 /////////////////////////////////////////////////////////   HOME   //////////////////////////////////////////////////////////
 const name = "Lawal Abdullahi Ayo";
@@ -139,86 +140,100 @@ function App() {
     }
   };
 
+  const [isLoading, setIsLoading] = useState(true);
+
+  useEffect(() => {
+    setTimeout(() => {
+      setIsLoading(false);
+    }, 500);
+  }, []);
+
   return (
     <>
-      <Nav />
-      <div id="home">
-        <Home
-          name={name}
-          profession={profession}
-          aboutMe={aboutMe}
-          github={githubAccountLink}
-          twitter={twitterAccountLink}
-          linkedin={linkedinAccountLink}
-        />
-      </div>
-      <Seperator />
-      <div id="features">
-        <Features
-          box1Title={febox1Title}
-          box1Description={febox1Description}
-          box2Title={febox2Title}
-          box2Description={febox2Description}
-          box3Title={febox3Title}
-          box3Description={febox3Description}
-        />
-      </div>
-      <Seperator />
-      <div id="portfolio">
-        <Portfolio
-          box1Img={pobox1Img}
-          box1NumOfLikes={pobox1NumOfLikes}
-          box1Title={pobox1Title}
-          box1Link={pobox1Link}
-          box2Img={pobox2Img}
-          box2NumOfLikes={pobox2NumOfLikes}
-          box2Title={pobox2Title}
-          box2Link={pobox2Link}
-          box3Img={pobox3Img}
-          box3NumOfLikes={pobox3NumOfLikes}
-          box3Title={pobox3Title}
-          box3Link={pobox3Link}
-          box4Img={pobox4Img}
-          box4NumOfLikes={pobox4NumOfLikes}
-          box4Title={pobox4Title}
-          box4Link={pobox4Link}
-          box5Img={pobox5Img}
-          box5NumOfLikes={pobox5NumOfLikes}
-          box5Title={pobox5Title}
-          box5Link={pobox5Link}
-          box6Img={pobox6Img}
-          box6NumOfLikes={pobox6NumOfLikes}
-          box6Title={pobox6Title}
-          box6Link={pobox6Link}
-        />
-      </div>
-      <Seperator />
-      <div id="resume">
-        <Resume />
-      </div>
-      <Seperator />
-      <div id="testimonial">
-        <Testimonial testimonials={testimonials} />
-      </div>
-      <Seperator />
-      <div id="pricing">
-        <Pricing
-          basicTitle={prBasicTitle}
-          basicPrice={prBasicPrice}
-          basicDescription={prbasicDescription}
-          standardTitle={prStandardTitle}
-          standardPrice={prStandardPrice}
-          standardDescription={prStandardDescription}
-          premiumTitle={prPremiumTitle}
-          premiumPrice={prPremiumPrice}
-          premiumDescription={prPremiumDescription}
-          openContactModal={openContactModal}
-        />
-      </div>
-      <Seperator />
-      <Footer />
-      <WhatsAppButton />
-      <BackToTop />
+      {isLoading ? (
+        <Spinner />
+      ) : (
+        <>
+          <Nav />
+          <div id="home">
+            <Home
+              name={name}
+              profession={profession}
+              aboutMe={aboutMe}
+              github={githubAccountLink}
+              twitter={twitterAccountLink}
+              linkedin={linkedinAccountLink}
+            />
+          </div>
+          <Seperator />
+          <div id="features">
+            <Features
+              box1Title={febox1Title}
+              box1Description={febox1Description}
+              box2Title={febox2Title}
+              box2Description={febox2Description}
+              box3Title={febox3Title}
+              box3Description={febox3Description}
+            />
+          </div>
+          <Seperator />
+          <div id="portfolio">
+            <Portfolio
+              box1Img={pobox1Img}
+              box1NumOfLikes={pobox1NumOfLikes}
+              box1Title={pobox1Title}
+              box1Link={pobox1Link}
+              box2Img={pobox2Img}
+              box2NumOfLikes={pobox2NumOfLikes}
+              box2Title={pobox2Title}
+              box2Link={pobox2Link}
+              box3Img={pobox3Img}
+              box3NumOfLikes={pobox3NumOfLikes}
+              box3Title={pobox3Title}
+              box3Link={pobox3Link}
+              box4Img={pobox4Img}
+              box4NumOfLikes={pobox4NumOfLikes}
+              box4Title={pobox4Title}
+              box4Link={pobox4Link}
+              box5Img={pobox5Img}
+              box5NumOfLikes={pobox5NumOfLikes}
+              box5Title={pobox5Title}
+              box5Link={pobox5Link}
+              box6Img={pobox6Img}
+              box6NumOfLikes={pobox6NumOfLikes}
+              box6Title={pobox6Title}
+              box6Link={pobox6Link}
+            />
+          </div>
+          <Seperator />
+          <div id="resume">
+            <Resume />
+          </div>
+          <Seperator />
+          <div id="testimonial">
+            <Testimonial testimonials={testimonials} />
+          </div>
+          <Seperator />
+          <div id="pricing">
+            <Pricing
+              basicTitle={prBasicTitle}
+              basicPrice={prBasicPrice}
+              basicDescription={prbasicDescription}
+              standardTitle={prStandardTitle}
+              standardPrice={prStandardPrice}
+              standardDescription={prStandardDescription}
+              premiumTitle={prPremiumTitle}
+              premiumPrice={prPremiumPrice}
+              premiumDescription={prPremiumDescription}
+              openContactModal={openContactModal}
+            />
+          </div>
+          <Seperator />
+          <Footer />
+          <WhatsAppButton />
+          <BackToTop />
+        </>
+      )}
     </>
   );
 }
